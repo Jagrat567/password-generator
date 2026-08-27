@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Free Random Password Generator</h1>
+    <div class="main-box">
+        <div class="first-box">
+            <input class="resultShow" placeholder="Select one checkbox">
+            <button role="button" class="copyBtn">Copy</button>
+        </div>
+        <div class="second-box">
+            <p>Password Length : </p>
+            <input value="10" type="number" class="pass_len">
+        </div>
+        <div class="options">
+            <p>Characters Used :</p>
+            <input style="width: 20px; height: 20px;" type="checkbox"  id="upper-case" name="uppercase">
+            <label for="upper-case" >ABC</label>
+            <input style="width: 20px; height: 20px;" type="checkbox" value="yes" id="lower-case" name="lowercase">
+            <label for="lower-case" >abc</label>
+            <input style="width: 20px; height: 20px;" type="checkbox" value="yes" id="numbers" name="integers">
+            <label for="numbers" >123</label>
+            <input style="width: 20px; height: 20px;" type="checkbox" value="yes" id="special_char" name="special_letters">
+            <label for="special_char" >#$&</label>
+        </div>
+        <p class="warning" style="color: red;"></p>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
